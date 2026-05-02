@@ -48,7 +48,6 @@ async function scheduleMaintenanceTasks() {
 
     const schedule = {};
 
-    // For each depot, run knapsack on its tasks
     for (const depot of depots) {
       const tasks = depot.MaintenanceTasks || [];
       const mechanicHours = depot.MechanicHours || 0;

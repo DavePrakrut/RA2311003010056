@@ -20,7 +20,6 @@ async function Log(stack, level, packageName, message) {
       { headers }
     );
   } catch (error) {
-    // silently fail to avoid breaking main app
   }
 }
 

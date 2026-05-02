@@ -1,10 +1,8 @@
-// 0/1 Knapsack implementation for vehicle maintenance scheduling
 function knapsack(tasks, maxHours) {
   const n = tasks.length;
   const dp = Array(maxHours + 1).fill(0);
   const selected = Array(maxHours + 1).fill(null).map(() => []);
 
-  // Build DP table
   for (let i = 0; i < n; i++) {
     const task = tasks[i];
     for (let w = maxHours; w >= task.Duration; w--) {
@@ -16,7 +14,6 @@ function knapsack(tasks, maxHours) {
     }
   }
 
-  // Find best result
   let maxImpact = 0;
   let bestTasks = [];
   for (let w = 0; w <= maxHours; w++) {

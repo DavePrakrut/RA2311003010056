@@ -1,0 +1,20 @@
+{
+  "name": "vehicle-maintenance-scheduler",
+  "version": "1.0.0",
+  "description": "Vehicle maintenance scheduler with logging and notification system",
+  "main": "notification_app_be/app.js",
+  "scripts": {
+    "start": "node notification_app_be/app.js",
+    "dev": "nodemon notification_app_be/app.js"
+  },
+  "keywords": ["scheduler", "vehicle", "maintenance"],
+  "author": "DavePrakrut",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
